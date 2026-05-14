@@ -1,0 +1,56 @@
+[
+{
+  "directory": "/Users/uk/Desktop/LocalRAG/build",
+  "command": "/usr/bin/c++  -I/Users/uk/Desktop/LocalRAG/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/LocalRAG.dir/src/main.cpp.o -c /Users/uk/Desktop/LocalRAG/src/main.cpp",
+  "file": "/Users/uk/Desktop/LocalRAG/src/main.cpp",
+  "output": "CMakeFiles/LocalRAG.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/uk/Desktop/LocalRAG/build",
+  "command": "/usr/bin/c++  -I/Users/uk/Desktop/LocalRAG/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/LocalRAG.dir/src/DocumentParser.cpp.o -c /Users/uk/Desktop/LocalRAG/src/DocumentParser.cpp",
+  "file": "/Users/uk/Desktop/LocalRAG/src/DocumentParser.cpp",
+  "output": "CMakeFiles/LocalRAG.dir/src/DocumentParser.cpp.o"
+},
+{
+  "directory": "/Users/uk/Desktop/LocalRAG/build",
+  "command": "/usr/bin/c++  -I/Users/uk/Desktop/LocalRAG/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/LocalRAG.dir/src/MetadataStore.cpp.o -c /Users/uk/Desktop/LocalRAG/src/MetadataStore.cpp",
+  "file": "/Users/uk/Desktop/LocalRAG/src/MetadataStore.cpp",
+  "output": "CMakeFiles/LocalRAG.dir/src/MetadataStore.cpp.o"
+},
+{
+  "directory": "/Users/uk/Desktop/LocalRAG/build",
+  "command": "/usr/bin/c++  -I/Users/uk/Desktop/LocalRAG/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/LocalRAG.dir/src/EmbeddingModel.cpp.o -c /Users/uk/Desktop/LocalRAG/src/EmbeddingModel.cpp",
+  "file": "/Users/uk/Desktop/LocalRAG/src/EmbeddingModel.cpp",
+  "output": "CMakeFiles/LocalRAG.dir/src/EmbeddingModel.cpp.o"
+},
+{
+  "directory": "/Users/uk/Desktop/LocalRAG/build",
+  "command": "/usr/bin/c++  -I/Users/uk/Desktop/LocalRAG/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/LocalRAG.dir/src/DenseRetriever.cpp.o -c /Users/uk/Desktop/LocalRAG/src/DenseRetriever.cpp",
+  "file": "/Users/uk/Desktop/LocalRAG/src/DenseRetriever.cpp",
+  "output": "CMakeFiles/LocalRAG.dir/src/DenseRetriever.cpp.o"
+},
+{
+  "directory": "/Users/uk/Desktop/LocalRAG/build",
+  "command": "/usr/bin/c++  -I/Users/uk/Desktop/LocalRAG/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/LocalRAG.dir/src/BM25Retriever.cpp.o -c /Users/uk/Desktop/LocalRAG/src/BM25Retriever.cpp",
+  "file": "/Users/uk/Desktop/LocalRAG/src/BM25Retriever.cpp",
+  "output": "CMakeFiles/LocalRAG.dir/src/BM25Retriever.cpp.o"
+},
+{
+  "directory": "/Users/uk/Desktop/LocalRAG/build",
+  "command": "/usr/bin/c++  -I/Users/uk/Desktop/LocalRAG/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/LocalRAG.dir/src/HybridRetriever.cpp.o -c /Users/uk/Desktop/LocalRAG/src/HybridRetriever.cpp",
+  "file": "/Users/uk/Desktop/LocalRAG/src/HybridRetriever.cpp",
+  "output": "CMakeFiles/LocalRAG.dir/src/HybridRetriever.cpp.o"
+},
+{
+  "directory": "/Users/uk/Desktop/LocalRAG/build",
+  "command": "/usr/bin/c++  -I/Users/uk/Desktop/LocalRAG/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/LocalRAG.dir/src/LLMEngine.cpp.o -c /Users/uk/Desktop/LocalRAG/src/LLMEngine.cpp",
+  "file": "/Users/uk/Desktop/LocalRAG/src/LLMEngine.cpp",
+  "output": "CMakeFiles/LocalRAG.dir/src/LLMEngine.cpp.o"
+},
+{
+  "directory": "/Users/uk/Desktop/LocalRAG/build",
+  "command": "/usr/bin/c++  -I/Users/uk/Desktop/LocalRAG/include -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/LocalRAG.dir/src/APIServer.cpp.o -c /Users/uk/Desktop/LocalRAG/src/APIServer.cpp",
+  "file": "/Users/uk/Desktop/LocalRAG/src/APIServer.cpp",
+  "output": "CMakeFiles/LocalRAG.dir/src/APIServer.cpp.o"
+}
+]

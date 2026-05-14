@@ -1,0 +1,3 @@
+/Users/uk/Desktop/LocalRAG/build/CMakeFiles/LocalRAG.dir
+/Users/uk/Desktop/LocalRAG/build/CMakeFiles/edit_cache.dir
+/Users/uk/Desktop/LocalRAG/build/CMakeFiles/rebuild_cache.dir
